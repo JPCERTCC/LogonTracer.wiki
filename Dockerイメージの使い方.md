@@ -2,7 +2,7 @@
 **2. [Dockerイメージの取得](#dockerイメージの取得)**  
 **3. [Dockerイメージの起動](#dockerイメージの起動)**  
 **4. [Web GUIへアクセス](#web-guiへアクセス)**  
-**5. [EVTXファイルのインポート](#evtxファイルのインポート)** 
+**5. [EVTXファイルのインポート](#evtxファイルのインポート)**
 
 Dockerを使用している場合は、以下のイメージを使用することができます。  
 https://hub.docker.com/r/jpcertcc/docker-logontracer/
@@ -25,7 +25,12 @@ Dockerをインストールしていない場合は、[DockerのWebサイト](ht
   LogonTracerが起動するまでしばらく待ちます。
 
 # Web GUIへアクセス
-  Webブラウザで **http://[IP_Address]:8080/** にアクセスします。JavaScriptを有効にして下さい。Dockerイメージにはサンプルデータが含まれています。初回アクセス時にはサンプルデータが表示されます。Web GUIからEVTXファイルをインポートすることで、このデータは削除されます。
+  Webブラウザで **http://[IP_Address]:8080/** にアクセスします。JavaScriptを有効にして下さい。Dockerイメージにはサンプルデータが含まれています。初回アクセス時にはサンプルデータが表示されます。Web GUIからEVTXファイルをインポートすることで、このデータは削除されます。  
+  
+  **サポートするブラウザ**
+  * Mozilla Firefox  
+  * Google Chrome  
+  * Microsoft Edge  
 
 # EVTXファイルのインポート
   Web GUIまたはlogontracer.pyを使用してイベントログをインポートします。EVTXをインポートした後、 **Webブラウザをリロードする必要があります** 。  

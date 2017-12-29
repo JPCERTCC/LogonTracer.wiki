@@ -2,7 +2,7 @@
 **2. [Pull Docker image](#pull-docker-image)**  
 **3. [Run Docker image](#run-docker-image)**  
 **4. [Accessing the Web GUI](#accessing-the-web-gui)**  
-**5. [Import EVTX](#import-evtx)** 
+**5. [Import EVTX](#import-evtx)**
 
 If you are using Docker, you can pull the following image.  
 https://hub.docker.com/r/jpcertcc/docker-logontracer/
@@ -22,12 +22,16 @@ If you do not have Docker, please check [this page](https://docs.docker.com/engi
      -e LTHOSTNAME=[IP_Address] \
      jpcertcc/docker-logontracer
   ```
-  Wait for a while for LogonTracer to run. 
+  Wait for a while for LogonTracer to run.
 
 # Accessing the Web GUI
   Access **http://[IP_Address]:8080/** via Web browser. Enable JavaScript on your browser.  
   Please note that docker image contains sample data on itself. And for the first access, you see the images by those data. This sample data will be purged for the first time you import your own logs.  
 
+  **Supported browsers**
+  * Mozilla Firefox  
+  * Google Chrome  
+  * Microsoft Edge  
 
 # Import EVTX
   Import the event log using Web GUI or logontracer.py. After importing EVTX, you need to **reload the web browser**.  

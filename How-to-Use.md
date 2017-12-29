@@ -19,6 +19,11 @@
 
 # Accessing the Web GUI
   Access **http://[LogonTracer_Server]:8080/** via Web browser. Please make sure to enable JavaScript on your browser.  
+  
+  **Supported browsers**
+  * Mozilla Firefox  
+  * Google Chrome  
+  * Microsoft Edge  
 
 # Import EVTX
   Import the event log using Web GUI or logontracer.py. After importing EVTX, you need to **reload the web page**.  

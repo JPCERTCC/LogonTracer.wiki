@@ -2,8 +2,6 @@
 **2. [Neo4jのインストール](#neo4jのインストール)**  
 **3. [LogonTracerのダウンロード](#logontracerのダウンロード)**  
 **4. [Pythonモジュールのインストール](#pythonモジュールのインストール)**  
-**5. [npmのインストール](#npmのインストール)**  
-**6. [Neo4j driverのインストール](#neo4j-driverのインストール)**  
 
 # 必要なパッケージのインストール
   Java 8とPython3をインストールしていない場合は、 [JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html)および[Python3](http://docs.python-guide.org/en/latest/starting/install3/osx/)をインストールしてください。
@@ -56,12 +54,4 @@ Neo4jの起動しているIPアドレスのポート7474にWebブラウザでア
 # Pythonモジュールのインストール
   ```shell
   $ pip3 install -r LogonTracer/requirements.txt
-  ```
-# npmのインストール
- npmをインストールしていない場合は、 [このページ](https://nodejs.org/en/download/package-manager/#macos)などを参考にインストールしてください。  
-# Neo4j driverのインストール
-  ```shell
-  $ cd LogonTracer/static
-  $ npm install neo4j-driver
-  ```
   ```

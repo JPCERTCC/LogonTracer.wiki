@@ -2,8 +2,6 @@
 **2. [Install Neo4j](#install-neo4j)**  
 **3. [Clone LogonTracer git repository](#clone-logontracer-git-repository)**  
 **4. [Install python3 requirements](#install-python3-requirements)**  
-**5. [Install npm](#install-npm)**  
-**6. [Install Neo4j driver](#install-neo4j-driver)**  
 
 The following is an example of installing LogonTracer on Debian. Special Thanks to [@nepobef](https://github.com/nepobef) for a very comprehensive [install guide](https://gist.github.com/nepobef/0f378ded038b35324e0106fcff79303c)!
 
@@ -13,7 +11,7 @@ The following is an example of installing LogonTracer on Debian. Special Thanks 
 # Install Neo4j
 [Download URL](https://neo4j.com/download/other-releases/#releases) (Neo4j Community Linux/Mac tarball)  
 Please check the [Neo4j web site](https://neo4j.com/docs/operations-manual/current/installation/linux/tarball/) and install Neo4j.  
-## Change Neo4j configuration to allow remote access 
+## Change Neo4j configuration to allow remote access
   ```shell
   $ cd [NEO4J_HOME]
   $ vi conf/neo4j.conf
@@ -58,14 +56,6 @@ Login with the default username(neo4j) and password(neo4j). Then you'll be promp
 # Install python3 requirements
   ```shell
   $ pip3 install -r LogonTracer/requirements.txt
-  ```
-# Install npm
-Please check [this page](https://linuxconfig.org/how-to-install-nodejs-on-debian-9-stretch-linux) and installing npm.  
-
-# Install Neo4j driver
-  ```shell
-  $ cd LogonTracer/static
-  $ npm install neo4j-driver
   ```
 
 That's it. Now move on to [How to Use](How-to-Use)!

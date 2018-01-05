@@ -2,8 +2,6 @@
 **2. [Neo4jのインストール](#neo4jのインストール)**  
 **3. [LogonTracerのダウンロード](#logontracerのダウンロード)**  
 **4. [Pythonモジュールのインストール](#pythonモジュールのインストール)**  
-**5. [npmのインストール](#npmのインストール)**  
-**6. [Neo4j driverのインストール](#neo4j-driverのインストール)**  
 
 以下はDebianにインストールする例です。また、参考となる[インストールガイド](https://gist.github.com/nepobef/0f378ded038b35324e0106fcff79303c)がありますので、参照してください。
 
@@ -58,11 +56,4 @@ Neo4jの起動しているIPアドレスのポート7474にWebブラウザでア
 # Pythonモジュールのインストール
   ```shell
   $ pip3 install -r LogonTracer/requirements.txt
-  ```
-# npmのインストール
- npmをインストールしていない場合は、 [このページ](https://linuxconfig.org/how-to-install-nodejs-on-debian-9-stretch-linux)などを参考にインストールしてください。  
-# Neo4j driverのインストール
-  ```shell
-  $ cd LogonTracer/static
-  $ npm install neo4j-driver
   ```

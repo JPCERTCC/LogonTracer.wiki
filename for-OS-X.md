@@ -2,8 +2,6 @@
 **2. [Install Neo4j](#install-neo4j)**  
 **3. [Clone LogonTracer git repository](#clone-logontracer-git-repository)**  
 **4. [Install python3 requirements](#install-python3-requirements)**  
-**5. [Install npm](#install-npm)**  
-**6. [Install Neo4j driver](#install-neo4j-driver)**  
 
 # Install packages
   If you do not have Java 8 and Python3 installed, please install [JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html) and [Python3](http://docs.python-guide.org/en/latest/starting/install3/osx/).
@@ -56,13 +54,6 @@ Login with the default username(neo4j) and password(neo4j). Then you'll be promp
 # Install python3 requirements
   ```shell
   $ pip3 install -r LogonTracer/requirements.txt
-  ```
-# Install npm
-Please check [this page](https://nodejs.org/en/download/package-manager/#macos) and installing npm.  
-# Install Neo4j driver
-  ```shell
-  $ cd LogonTracer/static
-  $ npm install neo4j-driver
   ```
 
 That's it. Now move on to [How to Use](How-to-Use)!

@@ -1,5 +1,5 @@
 # LogonTracer
-LogonTracer is investigate malicious logon by visualizing and analyzing Windows active directory event logs. This tool uses [PageRank](https://en.wikipedia.org/wiki/PageRank) and [ChangeFinder](https://pdfs.semanticscholar.org/c5bc/7ca31914d3cdfe1b2932cbc779875e645bbb.pdf) to detect malicious hosts and accounts from event logs. This tool visualizes the following event ids related to Windows logon based on [our previous research](https://www.first.org/resources/papers/conf2016/FIRST-2016-105.pdf).  
+LogonTracer is a tool to investigate malicious logon by visualizing and analyzing Windows active directory event logs. This tool uses [PageRank](https://en.wikipedia.org/wiki/PageRank) and [ChangeFinder](https://pdfs.semanticscholar.org/c5bc/7ca31914d3cdfe1b2932cbc779875e645bbb.pdf) to detect malicious hosts and accounts from event logs. This tool visualizes the following event ids related to Windows logon based on [our previous research](https://www.first.org/resources/papers/conf2016/FIRST-2016-105.pdf).  
 
 * **4624**: Successful logon  
 * **4625**: Logon failure  

@@ -68,12 +68,16 @@
   ![Web GUI Side Bar](https://raw.githubusercontent.com/JPCERTCC/LogonTracer/master/images/side_bar.png)
   * All users: Visualizing all users and hosts.  
   * SYSTEM privileges: Visualizing users with system privileges.  
+  * NTLM Remote Logon: Visualizing remote logon users and hosts using NTLM authentication. If not using NTLM authentication, it may be pass-the-hash.
   * RDP Logon: Visualizing RDP logon users and hosts (Logon type: 10).  
   * Network Logon: Visualizing logon users and hosts  from remote network (Logon type: 3).  
   * Batch Logon: Visualizing batch server logon (Logon type: 4).  
   * Service Logon: Visualizing Services Control Manager logon (Logon type: 5).  
   * ms14-068 exploit failure: Visualizing the error log that the ms14-068 exploit failed.  
   * Logon failure: Visualizing failed logon.  
+  * Add/Delete Users: Visualizing deleted or added users. 
+  * Domain Check: Visualizing all domain names. If an attacker is intrude into a network, there may be a malicious domain name. 
+  * Audit Policy Change: Visualizing changed audit policy.
 
 ## Node details (what icons on your graph means)
   * ![Node Red](https://raw.githubusercontent.com/JPCERTCC/LogonTracer/master/images/node_red.png) SYSTEM privileges account  

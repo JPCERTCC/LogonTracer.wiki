@@ -29,8 +29,8 @@
   Import the event log using Web GUI or logontracer.py. After importing EVTX, you need to **reload the web page**.  
 
 ## importing by Web GUI
-  Event log can be imported with upload EVTX button. If the import of the EVTX file is not successful, please check the "Log" button.  
-  <kbd>![Upload EVTX File](https://raw.githubusercontent.com/JPCERTCC/LogonTracer/master/images/upload.gif)</kbd>
+  Event log can be imported with upload EVTX button. Supported file format is EVTX or XML. If the import of the EVTX file is not successful, please check the "Log" button.  
+  ![Upload EVTX File](https://raw.githubusercontent.com/JPCERTCC/LogonTracer/master/images/upload.png)
 
 ## importing by python script
   Event log can be imported by logontracer.py option **-e**.  

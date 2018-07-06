@@ -9,7 +9,8 @@ LogonTracer is a tool to investigate malicious logon by visualizing and analyzin
 * **4672**: Assign special privileges  
 
 More details are described in the following documents:     
-* [Visualise Event Logs to Identify Compromised Accounts - LogonTracer -](http://blog.jpcert.or.jp/2017/11/visualise-event-logs-to-identify-compromised-accounts---logontracer-.html)  
+* [Visualise Event Logs to Identify Compromised Accounts - LogonTracer -](http://blog.jpcert.or.jp/2017/11/visualise-event-logs-to-identify-compromised-accounts---logontracer-.html) 
+* [Investigate Unauthorised Logon Attempts using LogonTracer](https://blog.jpcert.or.jp/2018/01/investigate-unauthorised-logon-attempts-using-logontracer.html)  
 
 ![LogonTracer](https://raw.githubusercontent.com/JPCERTCC/LogonTracer/master/images/sample.png)  
 

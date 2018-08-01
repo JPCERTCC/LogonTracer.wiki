@@ -26,7 +26,7 @@ Dockerをインストールしていない場合は、[DockerのWebサイト](ht
 
 # Web GUIへアクセス
   Webブラウザで **http://[IP_Address]:8080/** にアクセスします。JavaScriptを有効にして下さい。Dockerイメージにはサンプルデータが含まれています。初回アクセス時にはサンプルデータが表示されます。Web GUIからEVTXファイルをインポートすることで、このデータは削除されます。  
-  
+
   **サポートするブラウザ**
   * Mozilla Firefox  
   * Google Chrome  
@@ -36,8 +36,8 @@ Dockerをインストールしていない場合は、[DockerのWebサイト](ht
   Web GUIまたはlogontracer.pyを使用してイベントログをインポートします。EVTXをインポートした後、 **Webブラウザをリロードする必要があります** 。  
 
 ## Web GUIからインポートする方法
-  イベントログは"upload EVTX"ボタンでインポートできます。  
-  <kbd>![Upload EVTX File](https://raw.githubusercontent.com/JPCERTCC/LogonTracer/master/images/upload.gif)</kbd>
+  イベントログは"upload EVTX"ボタンでインポートできます。サポートしているファイルのフォーマットはEVTXまたはXML(イベントビューアーからエクスポートしたもの)です。EVTXファイルのインポートが成功しない場合は、"Log"ボタンで確認してください。  
+  ![Upload EVTX File](https://raw.githubusercontent.com/JPCERTCC/LogonTracer/master/images/upload.png)
 
 ## pythonスクリプトでインポートする方法
   logontracer.pyを使用して、ホスト上からDockerイメージにインポートできます。  
@@ -48,13 +48,19 @@ Dockerをインストールしていない場合は、[DockerのWebサイト](ht
   ```
 
 ### logontracer.pyを使ってインポート
-  イベントログはlogontracer.pyのオプション **-e** でインポートできます。  
+  イベントログはlogontracer.pyのオプション **-e** または **-x** でインポートできます。
   ```shell
   $ cd LogonTracer
   $ python3 logontracer.py --delete -e [EVTX File] -z [TIME Zone] -u neo4j -p password -s [Docker image IP Address]
   ```
+  or
+  ```shell
+  $ cd LogonTracer
+  $ python3 logontracer.py --delete -x [XML File] -z [TIME Zone] -u [USERNAME] -p [PASSWORD] -s [Docker image IP Address]
+  ```
   * --delete: Neo4jのデータを削除
   * -e: インポートするEVTXファイル
+  * -x: インポートするXMLファイル
   * -z: タイムゾーン (例: +9, -5)
   * -u: インストールしたNeo4jのユーザ名 (Dockerイメージは“neo4j”)
   * -p: インストールしたNeo4jのパスワード (Dockerイメージは“password”)

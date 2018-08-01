@@ -37,8 +37,8 @@ If you do not have Docker, please check [this page](https://docs.docker.com/engi
   Import the event log using Web GUI or logontracer.py. After importing EVTX, you need to **reload the web browser**.  
 
 ## Importing by Web GUI
-  Import Event log by clicking upload EVTX button.  
-  <kbd>![Upload EVTX File](https://raw.githubusercontent.com/JPCERTCC/LogonTracer/master/images/upload.gif)</kbd>
+  Event log can be imported with upload EVTX button. Supported file format is EVTX or XML(exported Event Viewer). If the import of the EVTX file is not successful, please check the "Log" button.  
+  ![Upload EVTX File](https://raw.githubusercontent.com/JPCERTCC/LogonTracer/master/images/upload.png)
 
 ## Importing by python script
   You can import from host to Docker image with logontracer.py.
@@ -49,13 +49,19 @@ If you do not have Docker, please check [this page](https://docs.docker.com/engi
   ```
 
 ### Import using logontracer.py
-  Event log can be imported by logontracer.py option **-e**.  
+  Event log can be imported by logontracer.py option **-e** or **-x**.  
   ```shell
   $ cd LogonTracer
   $ python3 logontracer.py --delete -e [EVTX File] -z [TIME Zone] -u neo4j -p password -s [Docker image IP Address]
   ```
+  or
+  ```shell
+  $ cd LogonTracer
+  $ python3 logontracer.py --delete -x [XML File] -z [TIME Zone] -u [USERNAME] -p [PASSWORD] -s [Docker image IP Address]
+  ```
   * --delete: Delete data in Neo4j
-  * -e: EVTX file to import
+  * -e: EVTX filename to import
+  * -x: XML filename to import
   * -z: Time zone (ex: +9, -5)
   * -u: Neo4j username (Docker image is “neo4j”)
   * -p: Neo4j password (Docker image is “password”)

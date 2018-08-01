@@ -19,7 +19,7 @@
 
 # Accessing the Web GUI
   Access **http://[LogonTracer_Server]:8080/** via Web browser. Please make sure to enable JavaScript on your browser.  
-  
+
   **Supported browsers**
   * Mozilla Firefox  
   * Google Chrome  
@@ -66,9 +66,14 @@
   [*] Script end. 2017/12/17 22:15:04
   ```
 
+## Notes for Import EVTX
+  Importing the EVTX file takes time to parse the file. To speed up, please convert the EVTX file to the XML file with the Event Viewer and import it.
+
 # Search and visualize the event log
   Use the navigation bar to search for account name, host name, IP address, event id and event count. You can also download graph data of CSV, JPG, PNG and JSON by Export button.  
   ![Web GUI Navigation Bar](https://raw.githubusercontent.com/JPCERTCC/LogonTracer/master/images/nav_bar.png)  
+
+## Sidebar
   Use drop-down menu to search for account names matching specific criteria.  
   ![Web GUI Side Bar](https://raw.githubusercontent.com/JPCERTCC/LogonTracer/master/images/side_bar.png)
   * All users: Visualizing all users and hosts.  
@@ -80,8 +85,8 @@
   * Service Logon: Visualizing Services Control Manager logon (Logon type: 5).  
   * ms14-068 exploit failure: Visualizing the error log that the ms14-068 exploit failed.  
   * Logon failure: Visualizing failed logon.  
-  * Add/Delete Users: Visualizing deleted or added users. 
-  * Domain Check: Visualizing all domain names. If an attacker is intrude into a network, there may be a malicious domain name. 
+  * Add/Delete Users: Visualizing deleted or added users.
+  * Domain Check: Visualizing all domain names. If an attacker is intrude into a network, there may be a malicious domain name.
   * Audit Policy Change: Visualizing changed audit policy.
 
 ## Node details (what icons on your graph means)
@@ -90,9 +95,12 @@
   * ![Node Green](https://raw.githubusercontent.com/JPCERTCC/LogonTracer/master/images/node_green.png) IP address and host  
 
 # Importance rank of accounts and hosts
-  LogonTracer is able to provide leveraged accounts/hosts by ranking. LogonTracer performs network analysis on the event log graph, and creates a ranking based on the “centrality” of each node. Centrality is an index which indicates each node’s proximity to the centre in a network. For calculation of centrality, PageRank is applied. PageRank is an algorithm for checking the importance of web pages. LogonTracer uses PageRank to examine the importance of accounts and hosts in a domain network. An account with high PageRank logs on to many hosts may be used by the attackers' lateral movement.  
+  LogonTracer is able to provide leveraged accounts/hosts by ranking. LogonTracer performs network analysis and statistical analysis on the event log graph, and creates a ranking based on the “centrality” of each node. Centrality is an index which indicates each node’s proximity to the centre in a network. For calculation of centrality, PageRank is applied. PageRank is an algorithm for checking the importance of web pages. LogonTracer uses PageRank to examine the importance of accounts and hosts in a domain network. An account with high PageRank logs on to many hosts may be used by the attackers' lateral movement. Also, by analyzing the transition of event ID with Hidden Markov Model and checking accounts that make a transition different from usual such as Pass-the-Ticket, the accuracy of PageRank is improved.  
   ![PageRank List](https://raw.githubusercontent.com/JPCERTCC/LogonTracer/master/images/rank.png)
 
 # Timeline
-  Timeline button displays hourly event log counts in time series. Hosts with drastic changes are highlighted. For detecting the increase of the count, Change Finder is applied as an anomaly detection method.  To download timeline summary and detailed CSV data, click "Download".  
+  Timeline button displays hourly event log counts in time series. Timeline has two display formats, table and graph. Hosts with drastic changes are highlighted. For detecting the increase of the count, Change Finder is applied as an anomaly detection method.  To download timeline summary and detailed CSV data, click "Download".  
+###### Table
   ![Timeline](https://raw.githubusercontent.com/JPCERTCC/LogonTracer/master/images/timeline.png)
+###### Graph
+  ![Timeline_graph](https://raw.githubusercontent.com/JPCERTCC/LogonTracer/master/images/timeline_graph.png)  

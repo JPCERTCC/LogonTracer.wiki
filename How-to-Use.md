@@ -73,9 +73,12 @@
   Use the navigation bar to search for account name, host name, IP address, event id and event count. You can also download graph data of CSV, JPG, PNG and JSON by Export button.  
   ![Web GUI Navigation Bar](https://raw.githubusercontent.com/JPCERTCC/LogonTracer/master/images/nav_bar.png)  
 
+  * search: Visualization of search host name and account name.  
+  * search path: Search for how exploit the administrator account from the account. (only one Username)  
+
 ## Sidebar
   Use drop-down menu to search for account names matching specific criteria.  
-  ![Web GUI Side Bar](https://raw.githubusercontent.com/JPCERTCC/LogonTracer/master/images/side_bar.png)
+  <img src="https://raw.githubusercontent.com/JPCERTCC/LogonTracer/master/images/side_bar.png" width="200">
   * All users: Visualizing all users and hosts.  
   * SYSTEM privileges: Visualizing users with system privileges.  
   * NTLM Remote Logon: Visualizing remote logon users and hosts using NTLM authentication. If not using NTLM authentication, it may be pass-the-hash.
@@ -85,6 +88,7 @@
   * Service Logon: Visualizing Services Control Manager logon (Logon type: 5).  
   * ms14-068 exploit failure: Visualizing the error log that the ms14-068 exploit failed.  
   * Logon failure: Visualizing failed logon.  
+  * Detect DCSync/DCShadow: Visualizing DCSync and DCShadow logs.  
   * Add/Delete Users: Visualizing deleted or added users.
   * Domain Check: Visualizing all domain names. If an attacker is intrude into a network, there may be a malicious domain name.
   * Audit Policy Change: Visualizing changed audit policy.

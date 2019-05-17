@@ -76,6 +76,9 @@
   * search: Visualization of search host name and account name.  
   * search path: Search for how exploit the administrator account from the account. (only one Username)  
 
+  Also you could filter events with time range from filter panel.   
+  ![Web GUI Filter panel](https://raw.githubusercontent.com/JPCERTCC/LogonTracer/master/images/filter_pannel.png) 
+
 ## Sidebar
   Use drop-down menu to search for account names matching specific criteria.  
   <img src="https://raw.githubusercontent.com/JPCERTCC/LogonTracer/master/images/side_bar.png" width="200">
@@ -92,6 +95,7 @@
   * Add/Delete Users: Visualizing deleted or added users.
   * Domain Check: Visualizing all domain names. If an attacker is intrude into a network, there may be a malicious domain name.
   * Audit Policy Change: Visualizing changed audit policy.
+  * Diff Graph: Compare specific two days and view the unique events.
 
 ## Node details (what icons on your graph means)
   * ![Node Red](https://raw.githubusercontent.com/JPCERTCC/LogonTracer/master/images/node_red.png) SYSTEM privileges account  

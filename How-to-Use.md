@@ -77,7 +77,7 @@
   * search path: Search for how exploit the administrator account from the account. (only one Username)  
 
   Also you could filter events with time range from filter panel.   
-  ![Web GUI Filter panel](https://raw.githubusercontent.com/JPCERTCC/LogonTracer/master/images/filter_pannel.png) 
+  ![Web GUI Filter panel](https://raw.githubusercontent.com/JPCERTCC/LogonTracer/master/images/filter_panel.png) 
 
 ## Sidebar
   Use drop-down menu to search for account names matching specific criteria.  

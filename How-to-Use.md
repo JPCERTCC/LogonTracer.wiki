@@ -67,7 +67,13 @@
   ```
 
 ## Notes for Import EVTX
-  Importing the EVTX file takes time to parse the file. To speed up, please convert the EVTX file to the XML file with the Event Viewer and import it.
+  Importing the EVTX file takes time to parse the file. To speed up, please convert the EVTX file to the XML file with the Event Viewer or wevtutil and import it.
+
+### wevtutil
+
+  ```shell
+  > wevtutil qe Security /f:XML
+  ```
 
 # Search and visualize the event log
   Use the navigation bar to search for account name, host name, IP address, event id and event count. You can also download graph data of CSV, JPG, PNG and JSON by Export button.  
@@ -77,7 +83,7 @@
   * search path: Search for how exploit the administrator account from the account. (only one Username)  
 
   Also you could filter events with time range from filter panel.   
-  ![Web GUI Filter panel](https://raw.githubusercontent.com/JPCERTCC/LogonTracer/master/images/filter_panel.png) 
+  ![Web GUI Filter panel](https://raw.githubusercontent.com/JPCERTCC/LogonTracer/master/images/filter_panel.png)
 
 ## Sidebar
   Use drop-down menu to search for account names matching specific criteria.  

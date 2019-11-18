@@ -6,6 +6,8 @@
 # Install packages
   If you do not have Java 8 and Python3 installed, please install [JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html) and [Python3](http://docs.python-guide.org/en/latest/starting/install3/osx/).
 
+  Notes: This tool supports Python3.5.3 or later.
+
 # Install Neo4j
 [Download URL](https://neo4j.com/download/other-releases/#releases) (Neo4j Community Linux/Mac tarball)  
 Please check the [Neo4j web site](https://neo4j.com/docs/operations-manual/current/installation/osx/) and install Neo4j.   

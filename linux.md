@@ -8,6 +8,8 @@
 # 必要なパッケージのインストール
  Java 8をインストールしていない場合は、[このページ](http://neo4j.com/docs/operations-manual/current/installation/linux/debian/#debian-ubuntu-prerequisites)を参考にインストールしてください。
 
+ 注意: このツールはPython3.5.3以上で動作します。
+
 # Neo4jのインストール
 [ダウンロードURL](https://neo4j.com/download/other-releases/#releases) (Neo4j Community Linux/Mac tarball)  
 [Neo4jのWebサイト](https://neo4j.com/docs/operations-manual/current/installation/linux/tarball/)を参考にインストールしてください。  

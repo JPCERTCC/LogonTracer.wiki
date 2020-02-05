@@ -14,6 +14,10 @@ More details are described in the following documents:
 
 ![LogonTracer](https://raw.githubusercontent.com/JPCERTCC/LogonTracer/master/images/sample.png)  
 
+**Dark Mode**
+
+![LogonTracer](https://raw.githubusercontent.com/JPCERTCC/LogonTracer/master/images/sample_dark.png)  
+
 ## Manual
 ### [1. Home](Home)
 ### [2. Hot to Install](how-to-install)

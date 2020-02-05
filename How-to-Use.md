@@ -30,6 +30,7 @@
 
 ## importing by Web GUI
   Event log can be imported with upload EVTX button. Supported file format is EVTX or XML(exported Event Viewer). If the import of the EVTX file is not successful, please check the "Log" button.  
+  To add a log, enable "Add additional EVTX or XML files".  
   ![Upload EVTX File](https://raw.githubusercontent.com/JPCERTCC/LogonTracer/master/images/upload.png)
 
 ## importing by python script

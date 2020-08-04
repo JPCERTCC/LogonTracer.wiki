@@ -43,7 +43,7 @@ If you do not have Docker, please check [this page](https://docs.docker.com/engi
 ## Importing by python script
   You can import from host to Docker image with logontracer.py.
 
-### Clone LogonTracer git repository
+### Clone LogonTracer github repository
   ```shell
   $ git clone https://github.com/JPCERTCC/LogonTracer.git
   ```

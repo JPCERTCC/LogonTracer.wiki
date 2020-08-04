@@ -12,7 +12,8 @@
     5. [Importance rank of accounts and hosts](How-to-Use#importance-rank-of-accounts-and-hosts)
     6. [Timeline](How-to-Use#timeline)
 4. [Jump start with Docker](jump-start-with-docker)
-5. [Important Notes](Important-Notes-(audit-policy-change-on-client-side))
+5. [Setup with Docker Compose](setup-with-docker-compose)
+6. [Important Notes](Important-Notes-(audit-policy-change-on-client-side))
 
 # マニュアル(日本語)
 
@@ -28,4 +29,5 @@
     5. [アカウントとホストの重要度](使用方法#アカウントとホストの重要度)
     6. [タイムライン](使用方法#タイムライン)
 4. [Dockerイメージの使い方](Dockerイメージの使い方)
-5. [注意](注意)
+5. [Docker Composeの使い方](docker-composeの使い方)
+6. [注意](注意)

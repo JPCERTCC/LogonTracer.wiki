@@ -23,4 +23,5 @@ More details are described in the following documents:
 ### [2. Hot to Install](how-to-install)
 ### [3. How to Use](how-to-use)
 ### [4. Jump start with Docker](jump-start-with-docker)
-### [5. Important Notes](Important-Notes-(audit-policy-change-on-client-side))
+### [5. Setup with Docker Compose](setup-with-docker-compose)
+### [6. Important Notes](Important-Notes-(audit-policy-change-on-client-side))

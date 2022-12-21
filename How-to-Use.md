@@ -1,9 +1,10 @@
 **1. [Start LogonTracer](How-to-Use#start-logontracer)**  
 **2. [Accessing the Web GUI](How-to-Use#accessing-the-web-gui)**  
-**3. [Import EVTX](How-to-Use#import-evtx)**  
-**4. [Search and visualize the event log](How-to-Use#search-and-visualize-the-event-log)**  
-**5. [Importance rank of accounts and hosts](How-to-Use#importance-rank-of-accounts-and-hosts)**  
-**6. [Timeline](How-to-Use#timeline)**  
+**3. [Login](How-to-Use#login)**  
+**4. [Import EVTX](How-to-Use#import-evtx)**  
+**5. [Search and visualize the event log](How-to-Use#search-and-visualize-the-event-log)**  
+**6. [Importance rank of accounts and hosts](How-to-Use#importance-rank-of-accounts-and-hosts)**  
+**7. [Timeline](How-to-Use#timeline)**  
 
 # Start LogonTracer
   Start LogonTracer by the following command option **-r**.  
@@ -24,6 +25,10 @@
   * Mozilla Firefox  
   * Google Chrome  
   * Microsoft Edge  
+
+# Login
+  Login with the default account (neo4j) from the Web GUI. The password you use to login is the one you set in Neo4j.  
+  ![Login GUI](https://raw.githubusercontent.com/JPCERTCC/LogonTracer/master/images/login.png)
 
 # Import EVTX
   Import the event log using Web GUI or logontracer.py. After importing EVTX, you need to **reload the web page**.  
@@ -48,32 +53,25 @@
 
   When successfuly imported, you will get messages like below.
   ```shell
-  $ python3 logontracer.py -e Security.evtx -z -3 -u neo4j -p password -s localhost
-  /usr/local/lib/python3.5/dist-packages/statsmodels/compat/pandas.py:56: FutureWarning: The pandas.core.datetools module is deprecated and will be removed in a future version. Please use the pandas.tseries module instead.
-  from pandas.core import datetools
-  [*] Script start. 2017/12/17 22:02:27
-  [*] Delete all nodes and relationships from this Neo4j database.
-  [*] Parse the EVTX file Security.evtx.
-  [*] Next recode number is 62032.
-  [*] Time zone is -3.
-  [*] Start parsing the EVTX file.
-  [*] Now loading 62000 records.
-  [*] Load finished.
-  [*] Total Event log is 62031.
-  [*] Calculate PageRank.
-  [*] Calculate ChangeFinder.
-  [*] Creating a graph data.
-  [*] Creation of a graph data finished.
-  [*] Script end. 2017/12/17 22:15:04
-  ```
-
-## Notes for Import EVTX
-  Importing the EVTX file takes time to parse the file. To speed up, please convert the EVTX file to the XML file with the Event Viewer or wevtutil and import it.
-
-### wevtutil
-
-  ```shell
-  > wevtutil qe Security /f:XML
+  $ python3 logontracer.py -e Security.evtx -z +9 -u neo4j -p password -s localhost
+  [+] Script start. 2022/11/17 10:17:29
+  [+] Neo4j Kernel 4.2.19 (Enterprise)
+  [+] Use database neo4j.
+  [+] Time zone is 9.
+  [+] Last record number is 1230539.
+  [+] Start parsing the EVTX file.
+  [+] Parse the EVTX file Security.evtx.
+  [+] Now loading 1230500 records.
+  [+] Load finished.
+  [+] Total Event log is 1230539.
+  [+] Filtered Event log is 20400.
+  [+] Create cache files.
+  [+] Calculate ChangeFinder.
+  [+] Calculate Hidden Markov Model.
+  [+] Calculate PageRank.
+  [+] Creating a graph data.
+  [+] Creation of a graph data finished.
+  [+] Script end. 2022/11/17 22:15:04
   ```
 
 # Search and visualize the event log
@@ -103,6 +101,7 @@
   * Domain Check: Visualizing all domain names. If an attacker is intrude into a network, there may be a malicious domain name.
   * Audit Policy Change: Visualizing changed audit policy.
   * Diff Graph: Compare specific two days and view the unique events.
+  * Sigma Scan: Event log search results using Sigma rules.
 
 ## Node details (what icons on your graph means)
   * ![Node Red](https://raw.githubusercontent.com/JPCERTCC/LogonTracer/master/images/node_red.png) SYSTEM privileges account  

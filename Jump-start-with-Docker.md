@@ -33,6 +33,10 @@ If you do not have Docker, please check [this page](https://docs.docker.com/engi
   * Google Chrome  
   * Microsoft Edge  
 
+# Login
+  Login with the default account (neo4j:password) from the Web GUI.  
+  ![Login GUI](https://raw.githubusercontent.com/JPCERTCC/LogonTracer/master/images/login.png)
+  
 # Import EVTX
   Import the event log using Web GUI or logontracer.py. After importing EVTX, you need to **reload the web browser**.  
 

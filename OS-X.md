@@ -4,13 +4,16 @@
 **4. [Pythonモジュールのインストール](#pythonモジュールのインストール)**  
 
 # 必要なパッケージのインストール
-  Java 8とPython3をインストールしていない場合は、 [JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html)および[Python3](http://docs.python-guide.org/en/latest/starting/install3/osx/)をインストールしてください。
+  Java をインストールしていない場合は、 [JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html)をインストールしてください。
 
-  注意: このツールはPython3.5.3以上で動作します。
+  注意: このツールはPython3.7.0以上で動作します。
 
 # Neo4jのインストール
-[ダウンロードURL](https://neo4j.com/download/other-releases/#releases) (Neo4j Community Linux/Mac tarball)  
+[ダウンロードURL](https://neo4j.com/download/other-releases/#releases) (Neo4j Community or Enterprise Linux/Mac tarball)  
 [Neo4jのWebサイト](https://neo4j.com/docs/operations-manual/current/installation/osx/)を参考にインストールしてください。  
+
+ 注意: このツールは**Neo4j 4.4**をサポートしています。
+ 
 ## リモートでアクセスできるようにNeo4jの設定を変更
   ```shell
   $ cd [NEO4J_HOME]

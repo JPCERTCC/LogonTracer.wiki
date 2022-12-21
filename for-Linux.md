@@ -6,13 +6,16 @@
 The following is an example of installing LogonTracer on Debian. Special Thanks to [@nepobef](https://github.com/nepobef) for a very comprehensive [install guide](https://gist.github.com/nepobef/0f378ded038b35324e0106fcff79303c)!
 
 # Install packages
-  If you do not have Java 8 installed, please check [this page](http://neo4j.com/docs/operations-manual/current/installation/linux/debian/#debian-ubuntu-prerequisites) and install it.
+  If you do not have Java installed, please check [this page](https://neo4j.com/docs/operations-manual/4.4/installation/linux/debian/#debian-ubuntu-prerequisites) and install it.
 
-  Notes: This tool supports Python3.5.3 or later.
+  Notes: This tool supports Python3.7.0 or later.
 
 # Install Neo4j
-[Download URL](https://neo4j.com/download/other-releases/#releases) (Neo4j Community Linux/Mac tarball)  
+[Download URL](https://neo4j.com/download/other-releases/#releases) (Neo4j Community or Enterprise Linux/Mac tarball)  
 Please check the [Neo4j web site](https://neo4j.com/docs/operations-manual/current/installation/linux/tarball/) and install Neo4j.  
+
+ Notes: This tool support **Neo4j 4.4**.
+
 ## Change Neo4j configuration to allow remote access
   ```shell
   $ cd [NEO4J_HOME]

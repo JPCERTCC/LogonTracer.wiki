@@ -9,7 +9,7 @@ LogonTracer is a tool to investigate malicious logon by visualizing and analyzin
 * **4672**: Assign special privileges  
 
 More details are described in the following documents:     
-* [Visualise Event Logs to Identify Compromised Accounts - LogonTracer -](https://blogs.jpcert.or.jp/en/2017/11/visualise-event-logs-to-identify-compromised-accounts---logontracer-.html)
+* [Visualise Event Logs to Identify Compromised Accounts - LogonTracer -](https://blogs.jpcert.or.jp/en/2017/11/visualise-event-logs-to-identify-compromised-accounts---logontracer-.html)  
 * [Investigate Unauthorised Logon Attempts using LogonTracer](https://blogs.jpcert.or.jp/en/2018/01/investigate-unauthorised-logon-attempts-using-logontracer.html)  
 
 ![LogonTracer](https://raw.githubusercontent.com/JPCERTCC/LogonTracer/master/images/sample.png)  
@@ -25,4 +25,6 @@ More details are described in the following documents:
 ### [4. Combining LogonTracer with Elasticsearch](combining-logontracer-with-elasticsearch)
 ### [5. Jump start with Docker](jump-start-with-docker)
 ### [6. Setup with Docker Compose](setup-with-docker-compose)
-### [7. Important Notes](Important-Notes-(audit-policy-change-on-client-side))
+### [7. Setup with SSL](setup-logontracer-with-ssl)
+### [8. Configuration](configuration)
+### [9. Important Notes](Important-Notes-(audit-policy-change-on-client-side))

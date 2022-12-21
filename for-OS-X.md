@@ -4,13 +4,16 @@
 **4. [Install python3 requirements](#install-python3-requirements)**  
 
 # Install packages
-  If you do not have Java 8 and Python3 installed, please install [JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html) and [Python3](http://docs.python-guide.org/en/latest/starting/install3/osx/).
+  If you do not have Java installed, please install [JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html).
 
-  Notes: This tool supports Python3.5.3 or later.
+  Notes: This tool supports Python3.7 or later.
 
 # Install Neo4j
-[Download URL](https://neo4j.com/download/other-releases/#releases) (Neo4j Community Linux/Mac tarball)  
-Please check the [Neo4j web site](https://neo4j.com/docs/operations-manual/current/installation/osx/) and install Neo4j.   
+[Download URL](https://neo4j.com/download/other-releases/#releases) (Neo4j Community or Enterprise Linux/Mac tarball)  
+Please check the [Neo4j web site](https://neo4j.com/docs/operations-manual/current/installation/osx/) and install Neo4j.  
+
+ Notes: This tool supports **Neo4j 4.4**.
+
 ## Change Neo4j configuration to allow remote access
   ```shell
   $ cd [NEO4J_HOME]

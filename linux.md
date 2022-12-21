@@ -6,13 +6,16 @@
 以下はDebianにインストールする例です。また、参考となる[インストールガイド](https://gist.github.com/nepobef/0f378ded038b35324e0106fcff79303c)がありますので、参照してください。
 
 # 必要なパッケージのインストール
- Java 8をインストールしていない場合は、[このページ](http://neo4j.com/docs/operations-manual/current/installation/linux/debian/#debian-ubuntu-prerequisites)を参考にインストールしてください。
+ Java をインストールしていない場合は、[このページ](https://neo4j.com/docs/operations-manual/4.4/installation/linux/debian/#debian-ubuntu-prerequisites)を参考にインストールしてください。
 
- 注意: このツールはPython3.5.3以上で動作します。
+ 注意: このツールはPython3.7.0以上で動作します。
 
 # Neo4jのインストール
-[ダウンロードURL](https://neo4j.com/download/other-releases/#releases) (Neo4j Community Linux/Mac tarball)  
+[ダウンロードURL](https://neo4j.com/download/other-releases/#releases) (Neo4j Community or Enterprise Linux/Mac tarball)  
 [Neo4jのWebサイト](https://neo4j.com/docs/operations-manual/current/installation/linux/tarball/)を参考にインストールしてください。  
+
+ 注意: このツールは**Neo4j 4.4**をサポートしています。
+
 ## リモートでアクセスできるようにNeo4jの設定を変更
   ```shell
   $ cd [NEO4J_HOME]

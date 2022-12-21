@@ -32,6 +32,10 @@ Dockerをインストールしていない場合は、[DockerのWebサイト](ht
   * Google Chrome  
   * Microsoft Edge  
 
+# ログイン
+  デフォルトアカウント(neo4j:password)でログインします。  
+  ![Login GUI](https://raw.githubusercontent.com/JPCERTCC/LogonTracer/master/images/login.png)
+  
 # EVTXファイルのインポート
   Web GUIまたはlogontracer.pyを使用してイベントログをインポートします。EVTXをインポートした後、 **Webブラウザをリロードする必要があります** 。  
 

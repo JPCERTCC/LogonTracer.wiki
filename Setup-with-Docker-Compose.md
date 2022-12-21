@@ -3,6 +3,7 @@
 **3. [Customize docker-compose.yml](#customize-docker-compose.yml)**  
 **4. [Create Compose Network](#create-compose-network)**  
 **5. [Start Docker Compose](#start-docker-compose)**
+**6. [Accessing the Web GUI](#accessing-the-web-gui)**
 
 If your LogonTracer has low performance with [Docker images](jump-start-with-docker), use Docker Compose.
 
@@ -48,3 +49,10 @@ If your LogonTracer has low performance with [Docker images](jump-start-with-doc
   ```
 
   It takes time to start Neo4j.
+
+# Accessing the Web GUI
+  Access **http://[IP_Address]:8080/** via Web browser. Enable JavaScript on your browser.  
+
+# Login
+  Login with the default account (neo4j:password) from the Web GUI.  
+  ![Login GUI](https://raw.githubusercontent.com/JPCERTCC/LogonTracer/master/images/login.png)

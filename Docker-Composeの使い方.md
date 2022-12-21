@@ -3,6 +3,7 @@
 **3. [docker-compose.ymlのカスタマイズ](#docker-compose.ymlのカスタマイズ)**  
 **4. [Composeネットワークの作成](#composeネットワークの作成)**  
 **5. [Docker Composeの起動](#docker-composeの起動)**  
+**6. [Web GUIへアクセス](#web-guiへアクセス)**  
 
 [Dockerイメージ](dockerイメージの使い方)だけでは、LogonTracerに十分なパフォーマンスが得られない場合は、Docker Composeを使ってください。
 
@@ -48,3 +49,10 @@
   ```
 
   Neo4jの起動に時間がかかることがあります。
+
+# Web GUIへアクセス
+  Webブラウザで **http://[IP_Address]:8080/** にアクセスします。JavaScriptを有効にして下さい。
+
+# ログイン
+  デフォルトアカウント(neo4j:password)でログインします。  
+  ![Login GUI](https://raw.githubusercontent.com/JPCERTCC/LogonTracer/master/images/login.png)

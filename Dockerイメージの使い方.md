@@ -12,11 +12,11 @@ Dockerをインストールしていない場合は、[DockerのWebサイト](ht
 
 # Dockerイメージの取得
   ```shell
-  $ docker pull jpcertcc/docker-logontracer
+  $ docker image pull jpcertcc/docker-logontracer
   ```
 # Dockerイメージの起動
   ```shell
-  $ docker run \
+  $ docker container run \
      --detach \
      --publish=7474:7474 --publish=7687:7687 --publish=8080:8080 \
      -e LTHOSTNAME=[IP_Address] \

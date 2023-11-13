@@ -119,8 +119,8 @@ $ docker network create neo4j-network
 ## Run Docker Compose
 
 ```shell
-$ docker-compose build
-$ docker-compose up -d
+$ docker compose build
+$ docker compose up -d
 ```
 
 # Remarks

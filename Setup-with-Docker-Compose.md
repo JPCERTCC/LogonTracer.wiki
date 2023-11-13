@@ -44,8 +44,8 @@ If your LogonTracer has low performance with [Docker images](jump-start-with-doc
 
 # Start Docker Compose
   ```shell
-  $ docker-compose build
-  $ docker-compose up -d
+  $ docker compose build
+  $ docker compose up -d
   ```
 
   It takes time to start Neo4j.

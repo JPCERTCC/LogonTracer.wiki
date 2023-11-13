@@ -44,8 +44,8 @@
 
 # Docker Composeの起動
   ```shell
-  $ docker-compose build
-  $ docker-compose up -d
+  $ docker compose build
+  $ docker compose up -d
   ```
 
   Neo4jの起動に時間がかかることがあります。

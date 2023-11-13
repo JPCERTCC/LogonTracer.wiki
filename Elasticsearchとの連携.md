@@ -120,8 +120,8 @@ $ docker network create neo4j-network
 ## Docker Composeの起動
 
 ```shell
-$ docker-compose build
-$ docker-compose up -d
+$ docker compose build
+$ docker compose up -d
 ```
 
 # 運用上の注意

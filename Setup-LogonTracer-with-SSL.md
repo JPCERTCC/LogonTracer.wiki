@@ -67,8 +67,8 @@ The following describes how to create a self-signed SSL certificate. If you can 
 # Start Docker Compose
 
   ```shell
-  $ docker-compose build
-  $ docker-compose up -d
+  $ docker compose build
+  $ docker compose up -d
   ```
 
 # Accessing the Web GUI
